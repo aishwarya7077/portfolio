@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Timesheet Extraction &amp; Ledger &mdash; Case Study | Dutpala Aishwarya</title>
+    <meta name="description" content="Case study: an AI-powered platform that ingests contractor timesheets from email and uploads, then supports extraction, review, approval, and invoicing.">
+    <link rel="icon" type="image/png" href="pictures/logo-128.png">
+    <link rel="stylesheet" href="casestudy.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="casestudy-page">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">&lt;</span><span class="logo-main">DA</span><span class="logo-text">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home" class="nav-link"><span>Home</span></a></li>
+                <li><a href="index.html#about" class="nav-link"><span>About</span></a></li>
+                <li><a href="index.html#projects" class="nav-link active"><span>Projects</span></a></li>
+                <li><a href="index.html#gallery" class="nav-link"><span>Art</span></a></li>
+                <li><a href="index.html#contact" class="nav-link"><span>Contact</span></a></li>
+                <li><a href="resume.html" class="nav-link"><span>Resume</span></a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="cs-container">
+
+        <div class="cs-actions">
+            <a href="index.html#projects" class="btn-back"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+        </div>
+
+        <!-- Masthead -->
+        <header class="cs-header" style="--washi: var(--washi-sage);">
+            <div class="cs-eyebrow">Case Study &middot; Frontend &amp; AI Workflows</div>
+            <h1 class="cs-title">AI Timesheet Extraction &amp; Ledger</h1>
+            <p class="cs-standfirst">
+                Contractor timesheets arrive as emails and uploaded documents &mdash; some neatly typed,
+                some scanned and smudged. The platform reads them with LLM-assisted extraction, then puts
+                a human in the loop before anything becomes an invoice.
+            </p>
+            <span class="cs-note">&mdash; the model reads, a person approves</span>
+
+            <div class="cs-meta">
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Role</span>
+                    <span class="cs-meta-value">Frontend &amp; API Integration</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Company</span>
+                    <span class="cs-meta-value">Fisec Global</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Domain</span>
+                    <span class="cs-meta-value">Document AI &amp; ledgering</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Status</span>
+                    <span class="cs-meta-value">In development</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Cover -->
+        <div class="cs-cover" style="--cover-a: rgba(63,90,80,0.18); --cover-b: rgba(112,96,132,0.16);">
+            <svg viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect x="300" y="60" width="200" height="230" rx="10" fill="var(--accent-primary)" fill-opacity="0.12" stroke="var(--accent-primary)" stroke-opacity="0.45"/>
+                <g stroke="var(--accent-tertiary)" stroke-opacity="0.5" stroke-width="1.4">
+                    <line x1="326" y1="108" x2="474" y2="108"/>
+                    <line x1="326" y1="140" x2="474" y2="140"/>
+                    <line x1="326" y1="172" x2="474" y2="172"/>
+                    <line x1="326" y1="204" x2="474" y2="204"/>
+                    <line x1="326" y1="236" x2="474" y2="236"/>
+                    <line x1="380" y1="84" x2="380" y2="262" stroke-opacity="0.3"/>
+                    <line x1="430" y1="84" x2="430" y2="262" stroke-opacity="0.3"/>
+                </g>
+                <g fill="var(--accent-primary)" fill-opacity="0.55">
+                    <rect x="334" y="92" width="34" height="10" rx="2"/>
+                    <rect x="334" y="124" width="26" height="10" rx="2"/>
+                    <rect x="334" y="156" width="30" height="10" rx="2"/>
+                </g>
+                <circle cx="500" cy="262" r="42" fill="var(--bg-secondary)" stroke="var(--accent-tertiary)" stroke-opacity="0.6"/>
+                <path d="M480 262 l13 14 l24 -30" fill="none" stroke="var(--accent-tertiary)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+                <g stroke="var(--accent-secondary)" stroke-opacity="0.4" stroke-dasharray="4 7" fill="none">
+                    <path d="M140 110 q90 70 150 30"/>
+                    <path d="M150 250 q70 -10 140 -40"/>
+                </g>
+                <g fill="var(--accent-tertiary)" fill-opacity="0.62">
+                    <circle cx="140" cy="110" r="5"/>
+                    <circle cx="150" cy="250" r="4.5"/>
+                    <circle cx="640" cy="120" r="4"/>
+                    <circle cx="628" cy="238" r="4"/>
+                </g>
+                <text x="632" y="178" text-anchor="middle" font-size="40" fill="var(--accent-primary)" fill-opacity="0.35">&#8377;</text>
+            </svg>
+        </div>
+
+        <!-- Problem -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-circle-question"></i> The problem</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                A contractor-heavy operation lives on timesheets, and those timesheets arrive
+                however the contractor felt like sending them: a tidy spreadsheet attached to an
+                email, a photographed sheet, a scanned PDF where the hours are half-legible. Someone
+                on the finance side then has to read each one, key the numbers in, check they aren't a
+                duplicate of last week's, match the name to the right employee, and only then turn it
+                into an invoice.
+            </p>
+            <p>
+                Done by hand, that work is slow and quietly error-prone &mdash; and the errors are the
+                expensive kind, because they flow straight into what people get paid and billed.
+            </p>
+            <div class="cs-callout">
+                <span class="cs-callout-label">The framing that shaped everything</span>
+                <p>
+                    Let the model do the reading, never the deciding. Extraction is automated;
+                    approval stays a deliberate human action, with the original document always one
+                    click away.
+                </p>
+            </div>
+        </section>
+
+        <!-- Approach -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-compass-drafting"></i> Approach</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                The platform is built around a pipeline: documents come in, the model extracts
+                structured data, a set of checks flags anything suspicious, and a reviewer confirms or
+                corrects before approval. Each stage is its own screen backed by its own endpoint, so a
+                timesheet's state is always visible rather than hidden inside a batch job.
+            </p>
+            <ul>
+                <li><strong>Ingestion</strong> &mdash; timesheets picked up from email and from direct document uploads, so nobody has to change how they already submit.</li>
+                <li><strong>Extraction</strong> &mdash; LLM-assisted, text-based by default, with optional vision-based processing for scanned or hard-to-read documents.</li>
+                <li><strong>Review checks</strong> &mdash; duplicate detection, period identification, employee matching, and basic data validation that surface problems instead of silently passing them through.</li>
+                <li><strong>Human review</strong> &mdash; a side-by-side comparison of extracted fields against the original file before anything is approved.</li>
+                <li><strong>Approval &amp; invoicing</strong> &mdash; approved timesheets feed invoice views and ledger updates.</li>
+                <li><strong>Export</strong> &mdash; invoices and records exported to PDF and Word from the structured data.</li>
+            </ul>
+        </section>
+
+        <!-- What I built -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-screwdriver-wrench"></i> What I worked on</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                My contribution sat where the application screens meet the backend &mdash; connecting
+                the frontend to the Python/FastAPI endpoints and building the review surfaces people
+                actually use.
+            </p>
+            <ul>
+                <li>Wired application screens to <strong>FastAPI endpoints</strong> for document uploads, extraction status, audit results, approvals, and invoice views.</li>
+                <li>Built the <strong>document-comparison and human-review workflow</strong>, so a reviewer can verify extracted information against the original file before approving it.</li>
+                <li>Supported the <strong>review checks</strong> &mdash; duplicate detection, extraction review, period identification, employee matching, and basic data validation.</li>
+                <li>Connected <strong>dashboard updates and invoice display</strong>, and the <strong>PDF / Word export</strong> features, to the structured data coming back from the APIs.</li>
+            </ul>
+            <div class="cs-callout">
+                <span class="cs-callout-label">Detail worth keeping</span>
+                <p>
+                    The original document is never more than a click from the extracted values. A
+                    number you can't trace back to the page it came from isn't a number a reviewer
+                    should be asked to approve.
+                </p>
+            </div>
+        </section>
+
+        <!-- How it was built -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-flask"></i> How it's built</h2>
+            <div class="cs-section-rule"></div>
+            <ul>
+                <li>A Next.js frontend consuming a Python/FastAPI backend across clearly separated endpoints per pipeline stage.</li>
+                <li>LLM-based extraction with a text-first path and a vision-based fallback for documents that don't read cleanly as text.</li>
+                <li>Structured records stored relationally, so invoices and exports are generated from data rather than re-parsed from documents.</li>
+                <li>API responses validated during integration to keep the contract between frontend and backend honest.</li>
+            </ul>
+            <div class="cs-stack">
+                <span>Next.js</span><span>React</span><span>TypeScript</span><span>FastAPI</span>
+                <span>Python</span><span>PostgreSQL</span><span>LLM Extraction</span><span>OCR / Vision</span>
+                <span>REST APIs</span><span>Postman</span>
+            </div>
+        </section>
+
+        <!-- Outcome -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-flag-checkered"></i> Where it stands</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                A timesheet now travels a visible path &mdash; ingested, extracted, checked, reviewed,
+                approved, invoiced &mdash; with a human confirming the step that matters and the
+                original always available for comparison.
+            </p>
+            <div class="cs-stats">
+                <div class="cs-stat">
+                    <span class="cs-stat-value">2</span>
+                    <span class="cs-stat-label">intake paths &mdash; email and document upload</span>
+                </div>
+                <div class="cs-stat">
+                    <span class="cs-stat-value">4</span>
+                    <span class="cs-stat-label">review checks before approval</span>
+                </div>
+                <div class="cs-stat">
+                    <span class="cs-stat-value">PDF + Word</span>
+                    <span class="cs-stat-label">export formats from structured data</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next -->
+        <nav class="cs-next">
+            <div>
+                <span class="cs-next-label">Next case study</span>
+                <a href="willingly.html">Willingly <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <a href="index.html#projects" class="btn-back"><i class="fas fa-grip"></i> All projects</a>
+        </nav>
+
+    </main>
+
+    <script>
+        // Mobile nav toggle — same behaviour as the other pages.
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                const open = navLinks.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', String(open));
+            });
+        }
+    </script>
+</body>
+</html>

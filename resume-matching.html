@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Matching Web Application &mdash; Case Study | Dutpala Aishwarya</title>
+    <meta name="description" content="Case study: an AI-powered resume matching web app that compares resumes against job descriptions, with scoring, ranking, and an AI chat assistant.">
+    <link rel="icon" type="image/png" href="pictures/logo-128.png">
+    <link rel="stylesheet" href="casestudy.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="casestudy-page">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">&lt;</span><span class="logo-main">DA</span><span class="logo-text">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home" class="nav-link"><span>Home</span></a></li>
+                <li><a href="index.html#about" class="nav-link"><span>About</span></a></li>
+                <li><a href="index.html#projects" class="nav-link active"><span>Projects</span></a></li>
+                <li><a href="index.html#gallery" class="nav-link"><span>Art</span></a></li>
+                <li><a href="index.html#contact" class="nav-link"><span>Contact</span></a></li>
+                <li><a href="resume.html" class="nav-link"><span>Resume</span></a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="cs-container">
+
+        <div class="cs-actions">
+            <a href="index.html#projects" class="btn-back"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+        </div>
+
+        <!-- Masthead -->
+        <header class="cs-header" style="--washi: var(--washi-blush);">
+            <div class="cs-eyebrow">Case Study &middot; Academic &middot; Frontend &amp; AI</div>
+            <h1 class="cs-title">Resume Matching Web Application</h1>
+            <p class="cs-standfirst">
+                An AI-powered app that compares uploaded resumes against a job description, scores and
+                ranks the candidates, and explains the result through a chat assistant &mdash; the
+                academic groundwork behind recruitment tooling.
+            </p>
+            <span class="cs-note">&mdash; the match, and the reason for it</span>
+
+            <div class="cs-meta">
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Role</span>
+                    <span class="cs-meta-value">Frontend Development</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Type</span>
+                    <span class="cs-meta-value">Academic Project</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Focus</span>
+                    <span class="cs-meta-value">AI-assisted matching</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Status</span>
+                    <span class="cs-meta-value">Completed</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Cover -->
+        <div class="cs-cover" style="--cover-a: rgba(112,96,132,0.16); --cover-b: rgba(180,85,61,0.14);">
+            <svg viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect x="190" y="70" width="150" height="210" rx="10" fill="var(--accent-primary)" fill-opacity="0.12" stroke="var(--accent-primary)" stroke-opacity="0.45"/>
+                <g stroke="var(--accent-tertiary)" stroke-opacity="0.5" stroke-width="1.4">
+                    <line x1="214" y1="110" x2="316" y2="110"/>
+                    <line x1="214" y1="138" x2="316" y2="138"/>
+                    <line x1="214" y1="166" x2="296" y2="166"/>
+                    <line x1="214" y1="194" x2="316" y2="194"/>
+                    <line x1="214" y1="222" x2="296" y2="222"/>
+                </g>
+                <rect x="460" y="70" width="150" height="210" rx="10" fill="var(--accent-secondary)" fill-opacity="0.1" stroke="var(--accent-secondary)" stroke-opacity="0.4"/>
+                <g stroke="var(--accent-secondary)" stroke-opacity="0.45" stroke-width="1.4">
+                    <line x1="484" y1="110" x2="586" y2="110"/>
+                    <line x1="484" y1="138" x2="586" y2="138"/>
+                    <line x1="484" y1="166" x2="566" y2="166"/>
+                    <line x1="484" y1="194" x2="586" y2="194"/>
+                </g>
+                <g stroke="var(--accent-primary)" stroke-opacity="0.55" stroke-width="3" fill="none" stroke-linecap="round">
+                    <path d="M340 175 l120 0"/>
+                    <path d="M432 162 l16 13 l-16 13"/>
+                </g>
+                <circle cx="400" cy="300" r="26" fill="var(--bg-secondary)" stroke="var(--accent-tertiary)" stroke-opacity="0.6"/>
+                <path d="M388 300 l8 9 l16 -19" fill="none" stroke="var(--accent-tertiary)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+            </svg>
+        </div>
+
+        <!-- Problem -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-circle-question"></i> The problem</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                Screening resumes against a job description by hand is slow, and worse, it's
+                inconsistent: the tenth resume gets read differently from the first, and two people
+                reviewing the same pile rank it two different ways. The intent is fair comparison;
+                the reality is fatigue.
+            </p>
+            <p>
+                The project set out to make that comparison repeatable &mdash; score every resume
+                against the same description on the same terms, rank them, and show <em>why</em> rather
+                than just handing over a number.
+            </p>
+        </section>
+
+        <!-- Approach -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-compass-drafting"></i> Approach</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                The app is a straightforward flow from account to insight: sign in, upload the resumes
+                and the job description, and read the ranked results &mdash; with an assistant on hand
+                for the follow-up questions a bare score can't answer.
+            </p>
+            <ul>
+                <li><strong>Accounts</strong> &mdash; login and registration with validation, so a session has a clear owner.</li>
+                <li><strong>Uploads</strong> &mdash; resume and job-description upload workflows as the entry point to matching.</li>
+                <li><strong>Scoring &amp; ranking</strong> &mdash; each resume scored against the description and ordered by fit.</li>
+                <li><strong>Results presentation</strong> &mdash; matching results shown through clear, structured views rather than raw output.</li>
+                <li><strong>AI chat assistant</strong> &mdash; an interactive layer for asking about a candidate or a result in plain language.</li>
+            </ul>
+        </section>
+
+        <!-- What I built -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-screwdriver-wrench"></i> What I built</h2>
+            <div class="cs-section-rule"></div>
+            <ul>
+                <li>Responsive <strong>login, registration, and dashboard</strong> interfaces with form validation and user-friendly navigation.</li>
+                <li>The <strong>resume and job-description upload workflows</strong>, feeding candidate scoring, ranking, and matching-result presentation.</li>
+                <li>An integrated <strong>AI chat assistant</strong> to support user interaction and surface insights about resume evaluation and candidate matching.</li>
+                <li>A results surface focused on <strong>presenting AI-generated output through clear, structured interfaces</strong>, so a reviewer reads a verdict rather than a data dump.</li>
+            </ul>
+            <div class="cs-callout">
+                <span class="cs-callout-label">Detail worth keeping</span>
+                <p>
+                    The score is never the whole answer. Pairing the ranking with a chat assistant
+                    turns "this candidate scored 82" into something a person can actually interrogate.
+                </p>
+            </div>
+        </section>
+
+        <!-- How it was built -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-flask"></i> How it's built</h2>
+            <div class="cs-section-rule"></div>
+            <ul>
+                <li>A component-based responsive frontend for the account, upload, and results screens.</li>
+                <li>Upload workflows wired to the matching and scoring logic behind the dashboard.</li>
+                <li>An AI chat assistant layered onto the results so insights are conversational, not just tabular.</li>
+            </ul>
+            <div class="cs-stack">
+                <span>React</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+                <span>AI Chat Assistant</span><span>REST APIs</span><span>Form Validation</span>
+            </div>
+        </section>
+
+        <!-- Outcome -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-flag-checkered"></i> Where it stands</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                The finished project takes a reviewer from sign-in to a ranked, explained shortlist:
+                upload the resumes, compare them against the job description on consistent terms, and
+                ask the assistant about anything the ranking leaves open. It's the academic precursor
+                to the recruitment work that followed.
+            </p>
+            <div class="cs-stats">
+                <div class="cs-stat">
+                    <span class="cs-stat-value">1</span>
+                    <span class="cs-stat-label">flow from upload to ranked shortlist</span>
+                </div>
+                <div class="cs-stat">
+                    <span class="cs-stat-value">AI</span>
+                    <span class="cs-stat-label">chat assistant for candidate insights</span>
+                </div>
+                <div class="cs-stat">
+                    <span class="cs-stat-value">100%</span>
+                    <span class="cs-stat-label">resumes scored on the same terms</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next -->
+        <nav class="cs-next">
+            <div>
+                <span class="cs-next-label">Next case study</span>
+                <a href="smart-home-security.html">Smart Home Security <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <a href="index.html#projects" class="btn-back"><i class="fas fa-grip"></i> All projects</a>
+        </nav>
+
+    </main>
+
+    <script>
+        // Mobile nav toggle — same behaviour as the other pages.
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                const open = navLinks.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', String(open));
+            });
+        }
+    </script>
+</body>
+</html>

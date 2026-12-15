@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Budget &amp; Workforce Tracker &mdash; Case Study | Dutpala Aishwarya</title>
+    <meta name="description" content="Case study: a responsive dashboard for tracking project budgets, actual spend, employee allocation, and worklogs, with CSV and PDF reporting.">
+    <link rel="icon" type="image/png" href="pictures/logo-128.png">
+    <link rel="stylesheet" href="casestudy.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="casestudy-page">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">&lt;</span><span class="logo-main">DA</span><span class="logo-text">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home" class="nav-link"><span>Home</span></a></li>
+                <li><a href="index.html#about" class="nav-link"><span>About</span></a></li>
+                <li><a href="index.html#projects" class="nav-link active"><span>Projects</span></a></li>
+                <li><a href="index.html#gallery" class="nav-link"><span>Art</span></a></li>
+                <li><a href="index.html#contact" class="nav-link"><span>Contact</span></a></li>
+                <li><a href="resume.html" class="nav-link"><span>Resume</span></a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="cs-container">
+
+        <div class="cs-actions">
+            <a href="index.html#projects" class="btn-back"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+        </div>
+
+        <!-- Masthead -->
+        <header class="cs-header" style="--washi: var(--washi-amber);">
+            <div class="cs-eyebrow">Case Study &middot; Academic &middot; Frontend</div>
+            <h1 class="cs-title">Project Budget &amp; Workforce Tracker</h1>
+            <p class="cs-standfirst">
+                A responsive dashboard that puts a project's money and its people on the same page
+                &mdash; budgets, actual spend, who's allocated where, and the hours behind every cost.
+            </p>
+            <span class="cs-note">&mdash; estimate versus actual, at a glance</span>
+
+            <div class="cs-meta">
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Role</span>
+                    <span class="cs-meta-value">Frontend Development</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Type</span>
+                    <span class="cs-meta-value">Academic Project</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Focus</span>
+                    <span class="cs-meta-value">Dashboards &amp; reporting</span>
+                </div>
+                <div class="cs-meta-item">
+                    <span class="cs-meta-label">Status</span>
+                    <span class="cs-meta-value">Completed</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Cover -->
+        <div class="cs-cover" style="--cover-a: rgba(180,85,61,0.16); --cover-b: rgba(63,90,80,0.16);">
+            <svg viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <line x1="120" y1="280" x2="680" y2="280" stroke="var(--accent-primary)" stroke-opacity="0.2"/>
+                <g fill="var(--accent-primary)" fill-opacity="0.45">
+                    <rect x="160" y="180" width="54" height="100" rx="5"/>
+                    <rect x="260" y="130" width="54" height="150" rx="5"/>
+                    <rect x="360" y="200" width="54" height="80" rx="5"/>
+                    <rect x="460" y="90" width="54" height="190" rx="5"/>
+                    <rect x="560" y="150" width="54" height="130" rx="5"/>
+                </g>
+                <polyline points="187,165 287,110 387,180 487,70 587,130" fill="none" stroke="var(--accent-tertiary)" stroke-opacity="0.6" stroke-width="2.4"/>
+                <g fill="var(--accent-tertiary)" fill-opacity="0.78">
+                    <circle cx="187" cy="165" r="5"/>
+                    <circle cx="287" cy="110" r="5"/>
+                    <circle cx="387" cy="180" r="5"/>
+                    <circle cx="487" cy="70" r="5"/>
+                    <circle cx="587" cy="130" r="5"/>
+                </g>
+                <circle cx="660" cy="200" r="26" fill="none" stroke="var(--accent-secondary)" stroke-opacity="0.5" stroke-width="3"/>
+                <text x="660" y="211" text-anchor="middle" font-size="28" fill="var(--accent-secondary)" fill-opacity="0.6">&#8377;</text>
+            </svg>
+        </div>
+
+        <!-- Problem -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-circle-question"></i> The problem</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                On most projects the budget lives in one place, the actual spend in another, and the
+                record of who worked how many hours in a third. By the time anyone stitches them
+                together, a project is already over budget &mdash; and nobody can say exactly where the
+                gap opened up.
+            </p>
+            <p>
+                What's missing is a single view: planned against actual, with the workforce behind the
+                numbers visible in the same screen rather than in a separate timesheet nobody opens.
+            </p>
+        </section>
+
+        <!-- Approach -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-compass-drafting"></i> Approach</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                The project was built as a management dashboard organised into focused modules, each
+                answering one question a project lead actually asks.
+            </p>
+            <ul>
+                <li><strong>Project management</strong> &mdash; the overview of active projects, their budgets, and status.</li>
+                <li><strong>Budget forecasting</strong> &mdash; projected cost against the money set aside.</li>
+                <li><strong>Cost tracking</strong> &mdash; actual expenses logged against each project.</li>
+                <li><strong>Employee performance &amp; allocation</strong> &mdash; who is assigned where, and how their time maps to cost.</li>
+                <li><strong>Worklog management</strong> &mdash; working hours captured as the raw material for both cost and utilisation.</li>
+            </ul>
+        </section>
+
+        <!-- What I built -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-screwdriver-wrench"></i> What I built</h2>
+            <div class="cs-section-rule"></div>
+            <ul>
+                <li>A <strong>responsive dashboard</strong> covering project budgets, actual expenses, employee allocation, working hours, and payment summaries.</li>
+                <li>Interactive modules for <strong>budget forecasting, cost tracking, employee performance summaries, and worklog management</strong>.</li>
+                <li><strong>Reporting views</strong> that compare budget estimates against actual expenses and track workforce utilisation over time.</li>
+                <li><strong>CSV export</strong> and <strong>print / PDF</strong> reporting, so a snapshot can be shared or filed without screenshotting the screen.</li>
+            </ul>
+            <div class="cs-callout">
+                <span class="cs-callout-label">Detail worth keeping</span>
+                <p>
+                    Estimate and actual sit in the same chart, not on two tabs. The most useful number
+                    on a budget dashboard is the distance between what you planned and what happened.
+                </p>
+            </div>
+        </section>
+
+        <!-- How it was built -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-flask"></i> How it's built</h2>
+            <div class="cs-section-rule"></div>
+            <ul>
+                <li>A component-based responsive frontend, so the same modules reflow cleanly from desktop to smaller screens.</li>
+                <li>Reporting views driven by the tracked data, with CSV and print/PDF output generated from the same source.</li>
+                <li>A module layout that keeps each concern &mdash; budget, cost, workforce, worklogs &mdash; independently legible.</li>
+            </ul>
+            <div class="cs-stack">
+                <span>React</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+                <span>Dashboards</span><span>Data Visualisation</span><span>CSV Export</span><span>PDF / Print</span>
+            </div>
+        </section>
+
+        <!-- Outcome -->
+        <section class="cs-section">
+            <h2 class="cs-section-title"><i class="fas fa-flag-checkered"></i> Where it stands</h2>
+            <div class="cs-section-rule"></div>
+            <p>
+                The result is a single place to watch a project's finances and workforce together
+                &mdash; budgets versus actuals, hours behind costs, and exports ready to hand to anyone
+                who needs the summary rather than the dashboard.
+            </p>
+            <div class="cs-stats">
+                <div class="cs-stat">
+                    <span class="cs-stat-value">5</span>
+                    <span class="cs-stat-label">modules, from forecasting to worklogs</span>
+                </div>
+                <div class="cs-stat">
+                    <span class="cs-stat-value">CSV + PDF</span>
+                    <span class="cs-stat-label">report export formats</span>
+                </div>
+                <div class="cs-stat">
+                    <span class="cs-stat-value">1</span>
+                    <span class="cs-stat-label">view for estimate versus actual</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next -->
+        <nav class="cs-next">
+            <div>
+                <span class="cs-next-label">Next case study</span>
+                <a href="resume-matching.html">Resume Matching Web App <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <a href="index.html#projects" class="btn-back"><i class="fas fa-grip"></i> All projects</a>
+        </nav>
+
+    </main>
+
+    <script>
+        // Mobile nav toggle — same behaviour as the other pages.
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                const open = navLinks.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', String(open));
+            });
+        }
+    </script>
+</body>
+</html>

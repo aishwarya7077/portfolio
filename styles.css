@@ -1004,7 +1004,7 @@ img { max-width: 100%; display: block; }
 .info-value { display: block; font-size: 13px; font-weight: 500; color: var(--text-primary); }
 
 /* ===== SKILLS ===== */
-.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 
 .skill-category {
     background: var(--bg-card);
@@ -1203,6 +1203,9 @@ img { max-width: 100%; display: block; }
 .project-image-placeholder.academic-1 { --mesh-a: rgba(63,90,80,0.32); --mesh-b: rgba(180,85,61,0.16); }
 .project-image-placeholder.academic-2 { --mesh-a: rgba(180,85,61,0.24); --mesh-b: rgba(63,90,80,0.28); }
 .project-image-placeholder.willingly { --mesh-a: rgba(112,96,132,0.3); --mesh-b: rgba(63,90,80,0.2); }
+.project-image-placeholder.timesheet { --mesh-a: rgba(63,90,80,0.3); --mesh-b: rgba(112,96,132,0.2); }
+.project-image-placeholder.academic-3 { --mesh-a: rgba(180,85,61,0.26); --mesh-b: rgba(63,90,80,0.22); }
+.project-image-placeholder.academic-4 { --mesh-a: rgba(112,96,132,0.26); --mesh-b: rgba(180,85,61,0.18); }
 
 .project-card:hover .project-image-placeholder { transform: scale(1.02); }
 
@@ -1450,6 +1453,16 @@ img { max-width: 100%; display: block; }
 .timeline-logo {
     width: 24px; height: 24px;
     border-radius: 4px; object-fit: contain;
+}
+
+.timeline-logo-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px; height: 24px;
+    font-size: 16px;
+    color: var(--accent-primary);
+    vertical-align: middle;
 }
 
 .timeline-project-desc {
